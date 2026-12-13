@@ -4,7 +4,7 @@ I build **real-time monitoring and alert systems**: software that watches news s
 
 If something is published, changed or launched anywhere on the web, I want to know first, and I build the tools that make that possible.
 
-## ✨ What I'm running: Watchtower
+##  What I'm running: Watchtower
 
 A private 24/7 monitoring platform I designed and operate on my own Linux server.
 
@@ -17,7 +17,7 @@ A private 24/7 monitoring platform I designed and operate on my own Linux server
 - **Delivery:** Telegram channels and desktop pop-ups, with an outbox that survives outages
 - **Operations:** systemd services, SQLite, per-source backoff, latency tracking, deploys with backups
 
-## 🧰 Open source
+##  Open source
 
 | Project | What it does |
 |---|---|
@@ -37,7 +37,7 @@ All three are standard-library Python with tests, and each one is a cleaned-up p
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## 💼 Work with me
+##  Work with me
 
 I take on small, well-defined builds:
 
@@ -46,4 +46,3 @@ I take on small, well-defined builds:
 - 🤖 AI filtering and summaries of incoming content
 - ⚙️ Automations and integrations on your own server
 
-[![Email](https://custom-icon-badges.demolab.com/badge/-vincenung91@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vincenung91@gmail.com)
