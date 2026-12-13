@@ -2,13 +2,13 @@
 
 I build **memory tools for AI agents** and **real-time monitoring systems** in Python.
 
-## [Recall As Of](https://github.com/nensinga/recall-as-of)
+## [Temnora](https://github.com/nensinga/temnora)
 
 What did an agent know when it made a decision? If a correction arrives two days late, I want to see both the original answer and the revised one, down to the messages behind each.
 
-Recall As Of uses SQLite to track when a rule took effect and when the agent learned about it. A local language model can extract decisions from plain text. The evaluation shows where the model mistook a suggestion for an instruction.
+Temnora uses SQLite to track when a rule took effect and when the agent learned about it. A local language model can extract decisions from plain text. The evaluation shows where the model mistook a suggestion for an instruction.
 
-[Try the interactive timeline](https://nensinga.github.io/recall-as-of/) · [See the 24 test cases and results](https://github.com/nensinga/recall-as-of/tree/main/evals)
+[Try the interactive timeline](https://nensinga.github.io/temnora/) · [See the 24 test cases and results](https://github.com/nensinga/temnora/tree/main/evals)
 
 ##  What I'm running: Watchtower
 
