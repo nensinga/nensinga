@@ -1,8 +1,14 @@
 # Hey!
 
-I build **real-time monitoring and alert systems**: software that watches news sites, web pages, apps and feeds around the clock, filters what matters with AI, and delivers it to Telegram within seconds.
+I build **memory tools for AI agents** and **real-time monitoring systems** in Python.
 
-If something is published, changed or launched anywhere on the web, I want to know first, and I build the tools that make that possible.
+## [Recall As Of](https://github.com/nensinga/recall-as-of)
+
+What did an agent know when it made a decision? If a correction arrives two days late, I want to see both the original answer and the revised one, down to the messages behind each.
+
+Recall As Of uses SQLite to track when a rule took effect and when the agent learned about it. A local language model can extract decisions from plain text. The evaluation shows where the model mistook a suggestion for an instruction.
+
+[Try the interactive timeline](https://nensinga.github.io/recall-as-of/) · [See the 24 test cases and results](https://github.com/nensinga/recall-as-of/tree/main/evals)
 
 ##  What I'm running: Watchtower
 
@@ -17,7 +23,7 @@ A private 24/7 monitoring platform I designed and operate on my own Linux server
 - **Delivery:** Telegram channels and desktop pop-ups, with an outbox that survives outages
 - **Operations:** systemd services, SQLite, per-source backoff, latency tracking, deploys with backups
 
-##  Open source
+##  Open source tools from Watchtower
 
 | Project | What it does |
 |---|---|
