@@ -1,4 +1,4 @@
-# Hi! 👋 I'm **Nevermore**
+# Hey!
 
 I build **real-time monitoring and alert systems**: software that watches news sites, web pages, apps and feeds around the clock, filters what matters with AI, and delivers it to Telegram within seconds.
 
