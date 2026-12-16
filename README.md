@@ -23,15 +23,16 @@ A private 24/7 monitoring platform I designed and operate on my own Linux server
 - **Delivery:** Telegram channels and desktop pop-ups, with an outbox that survives outages
 - **Operations:** systemd services, SQLite, per-source backoff, latency tracking, deploys with backups
 
-##  Open source tools from Watchtower
+##  Open source tools
 
 | Project | What it does |
 |---|---|
+| [**solana-wallet-watch**](https://github.com/nensinga/solana-wallet-watch) | Telegram alerts seconds after a Solana wallet buys, sells, sends or receives, with catch-up after downtime |
 | [**news-watch**](https://github.com/nensinga/news-watch) | Real-time news alerts: feed and sitemap polling, keyword + AI filtering, Telegram delivery |
 | [**page-watch**](https://github.com/nensinga/page-watch) | Website change alerts without false alarms: visible-text diffs, noise rules, new-words-only mode |
 | [**job-scout**](https://github.com/nensinga/job-scout) | Freelance job alerts: AI fit and risk check against your own profile, budget parsing, cost cap |
 
-All three are standard-library Python with tests, and each one is a cleaned-up part of Watchtower.
+All four are small Python projects with tests. news-watch, page-watch and job-scout are cleaned-up parts of Watchtower.
 
 ## 🛠 Tools I work with
 
@@ -49,6 +50,7 @@ I take on small, well-defined builds:
 
 - 🔔 Alert bots for Telegram or Discord: news, websites, prices, listings, announcements
 - 👀 Website and app change tracking
+- 🪙 Crypto tools for traders and teams: wallet alerts, on-chain monitoring, exchange and DEX integrations
 - 🤖 AI filtering and summaries of incoming content
 - ⚙️ Automations and integrations on your own server
 
