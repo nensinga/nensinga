@@ -1,6 +1,6 @@
 # Hey!
 
-I build **memory tools for AI agents** and **real-time monitoring systems** in Python.
+I build **memory tools for AI agents** and **real-time monitoring systems** in Python and Rust.
 
 ## [Temnora](https://github.com/nensinga/temnora)
 
@@ -27,16 +27,16 @@ A private 24/7 monitoring platform I designed and operate on my own Linux server
 
 | Project | What it does |
 |---|---|
-| [**solana-wallet-watch**](https://github.com/nensinga/solana-wallet-watch) | Telegram alerts seconds after a Solana wallet buys, sells, sends or receives, with catch-up after downtime |
-| [**news-watch**](https://github.com/nensinga/news-watch) | Real-time news alerts: feed and sitemap polling, keyword + AI filtering, Telegram delivery |
-| [**page-watch**](https://github.com/nensinga/page-watch) | Website change alerts without false alarms: visible-text diffs, noise rules, new-words-only mode |
-| [**job-scout**](https://github.com/nensinga/job-scout) | Freelance job alerts: AI fit and risk check against your own profile, budget parsing, cost cap |
+| [**poison-guard**](https://github.com/nensinga/poison-guard) | Finds address poisoning on Solana: lookalike addresses that imitate the wallets you pay, with a check before every payment. Rust |
+| [**solana-wallet-watch**](https://github.com/nensinga/solana-wallet-watch) | Telegram alerts seconds after a Solana wallet buys, sells, sends, receives or claims pump.fun fees, with catch-up after downtime |
+| [**watchtower-alerts**](https://github.com/nensinga/watchtower-alerts) | News, web page and freelance job alerts from one config: keyword + AI filters, noise-free page diffs, one retrying outbox |
 
-All four are small Python projects with tests. news-watch, page-watch and job-scout are cleaned-up parts of Watchtower.
+All three have tests that run on every push. watchtower-alerts is the open-source part of Watchtower.
 
 ## 🛠 Tools I work with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
@@ -50,7 +50,7 @@ I take on small, well-defined builds:
 
 - 🔔 Alert bots for Telegram or Discord: news, websites, prices, listings, announcements
 - 👀 Website and app change tracking
-- 🪙 Crypto tools for traders and teams: wallet alerts, on-chain monitoring, exchange and DEX integrations
+- 🪙 Crypto tools for traders and teams: wallet alerts and security, on-chain monitoring, exchange and DEX integrations
 - 🤖 AI filtering and summaries of incoming content
 - ⚙️ Automations and integrations on your own server
 
