@@ -29,9 +29,9 @@ A private 24/7 monitoring platform I designed and operate on my own Linux server
 |---|---|
 | [**poison-guard**](https://github.com/nensinga/poison-guard) | Finds address poisoning on Solana: lookalike addresses that imitate the wallets you pay, with a check before every payment. Rust |
 | [**solana-wallet-watch**](https://github.com/nensinga/solana-wallet-watch) | Telegram alerts seconds after a Solana wallet buys, sells, sends, receives or claims pump.fun fees, with catch-up after downtime |
-| [**watchtower-alerts**](https://github.com/nensinga/watchtower-alerts) | News, web page and freelance job alerts from one config: keyword + AI filters, noise-free page diffs, one retrying outbox |
+| [**watchtower**](https://github.com/nensinga/watchtower) | News, web page and freelance job alerts from one config: keyword + AI filters, noise-free page diffs, one retrying outbox |
 
-All three have tests that run on every push. watchtower-alerts is the open-source part of Watchtower.
+All three have tests that run on every push. The watchtower repo is the open-source part of the Watchtower system above.
 
 ## 🛠 Tools I work with
 
